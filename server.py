@@ -32,7 +32,7 @@ from pyngrok import ngrok, conf
 
 from otp_store import OTPStore
 
-load_dotenv(dotenv_path="../../.env")
+load_dotenv()  # loads .env from this directory
 
 HTTP_PORT = int(os.getenv("HTTP_PORT", "8000"))
 NGROK_AUTH_TOKEN = os.getenv("NGROK_AUTH_TOKEN", "")
@@ -96,7 +96,7 @@ def _spell_otp(otp: str) -> str:
 def _normalize_phone(raw: str) -> str:
     """
     Fix URL encoding: Vobiz decodes '+' as a space in query params.
-    ' 919148227303' → '+919148227303'
+    ' 15550003333' → '+15550003333'
     """
     raw = raw.strip()
     if raw and not raw.startswith("+"):
