@@ -1,6 +1,6 @@
-# 03 — OTP / Verification Call
+# Vobiz XML — OTP / Verification Call
 
-Calls a number and reads out a one-time password (OTP) digit by digit with natural pauses. The caller can press 1 to hear the OTP again.
+A ready-to-run Python sample app for the [Vobiz](https://vobiz.ai) Voice API: it places an outbound call and reads a one-time password (OTP) back to the caller digit by digit with natural pauses, using Vobiz XML. The caller can press 1 to hear the OTP again.
 
 ## Call Flow
 
@@ -73,3 +73,22 @@ python ../../make_call.py --to +91XXXXXXXXXX --answer-url "https://your-ngrok-ur
 - `<Speak>` — reads out the OTP with digit spacing
 - `<Gather inputType="dtmf" numDigits="1">` — listens for repeat request
 - `<Hangup>` — ends the call
+
+---
+
+## Built by Team Vobiz
+
+[Vobiz](https://vobiz.ai) is a programmable voice & SIP-trunking platform for
+voice APIs, SIP trunking, and AI voice agents. This repository is built and
+maintained by the Vobiz team.
+
+**Maintainer:** Piyush Sahoo — [piyush@vobiz.ai](mailto:piyush@vobiz.ai) · [LinkedIn](https://www.linkedin.com/in/piyush-s713/)
+
+Questions, or want to talk through an integration? Open an issue on this repo,
+or reach out directly at [piyush@vobiz.ai](mailto:piyush@vobiz.ai).
+
+**Useful links:** [Docs](https://docs.vobiz.ai) · [API reference](https://docs.vobiz.ai/api-reference) · [Sign up](https://vobiz.ai)
+
+## License
+
+[MIT](./LICENSE) © Vobiz
