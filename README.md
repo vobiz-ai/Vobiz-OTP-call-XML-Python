@@ -32,8 +32,8 @@ Verify users by phone call: your app asks for a one-time code, the server calls 
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/vobiz-ai/Vobiz-OTP-call-XML-Python.git
-cd Vobiz-OTP-call-XML-Python
+git clone https://github.com/vobiz-ai/vobiz-xml-otp-call.git
+cd vobiz-xml-otp-call
 ```
 
 ### 2. Install the dependencies
@@ -156,14 +156,14 @@ surface, not as a demo endpoint.
 
 - [Docs page for this example](https://www.vobiz.ai/docs/examples/vobiz-otp-call-xml-python)
 - [Reference](./REFERENCE.md): the full call flow, file layout, endpoints and customization notes
-- [Appointment reminder calls with VobizXML](https://github.com/vobiz-ai/-Vobiz-Appointment-reminder-XML-Python): another outbound call, with a key press to confirm.
-- [Keypad phone number capture with VobizXML](https://github.com/vobiz-ai/Vobiz-Number-Capture-XML-Python): collect a number from the caller's keypad.
+- [Appointment reminder calls with VobizXML](https://github.com/vobiz-ai/vobiz-xml-appointment-reminder): another outbound call, with a key press to confirm.
+- [Keypad phone number capture with VobizXML](https://github.com/vobiz-ai/vobiz-xml-number-capture): collect a number from the caller's keypad.
 - [Make an outbound call](https://www.vobiz.ai/docs/call/make-call): the Call API the server uses.
 - [Speak XML element: read text aloud on a call](https://www.vobiz.ai/docs/xml/speak): every `<Speak>` attribute.
 
 ## Support
 
-- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/Vobiz-OTP-call-XML-Python/issues).
+- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/vobiz-xml-otp-call/issues).
 - **Your account, your numbers or a live call:** in the [Vobiz Console](https://console.vobiz.ai), click **Support** > **Submit a Ticket**. Include the call UUID and the time of the call. Never share your Auth Token.
 - **Platform status:** [status.vobiz.ai](https://status.vobiz.ai)
 
